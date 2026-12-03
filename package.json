@@ -1,0 +1,15 @@
+{
+  "name": "copilot-navisworks-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-plugin": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\build-plugin.ps1",
+    "install-bridge": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\install.ps1",
+    "test": "node .\\tests\\smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

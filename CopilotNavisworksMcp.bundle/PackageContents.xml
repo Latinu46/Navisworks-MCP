@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="Navisworks" Name="Copilot Navisworks MCP" Description="MCP bridge add-in for Navisworks Manage 2025." AppVersion="0.1.0" ProductType="Application" Author="Latinu46" ProductCode="{A2B3C4D5-E6F7-4890-AB12-3456789ABCDE}" UpgradeCode="{B3C4D5E6-F7A8-4901-BC23-456789ABCDEF}">
+  <Components Description="Navisworks Manage 2025 MCP bridge">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN" SeriesMin="Nw22" SeriesMax="Nw22" />
+    <ComponentEntry AppName="CopilotNavisworksMcpBridge" AppType="ManagedPlugin" Version="0.1.0" ModuleName="./Contents/Windows/CopilotNavisworksMcpBridge.dll" AppDescription="Copilot Navisworks MCP bridge" />
+  </Components>
+</ApplicationPackage>
